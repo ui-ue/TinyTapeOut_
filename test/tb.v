@@ -28,7 +28,8 @@ module tb ();
 `endif
 
   // Replace tt_um_example with your module name:
-  tt_um_example user_project (
+  // Creates an instance of user module called user_project
+  tt_um_ui_ue_vga user_project (
 
       // Include power ports for the Gate Level test:
 `ifdef GL_TEST
